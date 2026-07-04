@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Champion of Justice | Usagi Tsukino</title>
+    <style>
+        :root {
+            --pink: #ff9a9e;
+            --dark-pink: #fecfef;
+            --sailor-blue: #4a90e2;
+            --tiara-gold: #f5a623;
+            --white: #ffffff;
+            --dark-text: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--pink) 0%, var(--dark-pink) 100%);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--tiara-gold);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            color: var(--sailor-blue);
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        header p {
+            font-style: italic;
+            color: #e84393;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .hero img {
+            width: 150px;
+            height: 150px;
+            background: #ffeaa7; /* Placeholder color for an image */
+            border-radius: 50%;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 4px solid var(--tiara-gold);
+            line-height: 150px;
+            font-size: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--sailor-blue);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--dark-pink);
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style-type: "🌙 ";
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: rgba(0,0,0,0.6);
+        }
+
+        /* Fun quote block */
+        blockquote {
+            background: var(--sailor-blue);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-style: italic;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌙 Usagi Tsukino 🌙</h1>
+        <p>The Pretty Guardian Who Fights for Love and for Justice!</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="hero">
+            <!-- You can replace the emoji with an actual image URL later -->
+            <div class="hero-img">🐰</div>
+            <h2>In the name of the moon, I'll punish you!</h2>
+            <p style="margin-top: 15px; color: #636e72;">
+                Welcome to the ultimate fan capsule dedicated to anime's favorite crybaby superhero. 
+                From a clumsy teenager failing her middle school exams to the legendary Neo-Queen Serenity, 
+                Usagi taught us all the power of love, friendship, and a really good nap.
+            </p>
+        </section>
+
+        <blockquote>
+            "Thinking isn't going to get us anywhere. We just have to push through with guts!"
+        </blockquote>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Vitals & Stats</h3>
+                <ul>
+                    <li><strong>Alter Ego:</strong> Sailor Moon / Princess Serenity</li>
+                    <li><strong>Birthday:</strong> June 30 (Cancer ♋)</li>
+                    <li><strong>Blood Type:</strong> O</li>
+                    <li><strong>Favorite Food:</strong> Cake & Ice Cream</li>
+                    <li><strong>Least Favorite:</strong> Carrots</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Signature Powers</h3>
+                <ul>
+                    <li>Moon Prism Power Makeup</li>
+                    <li>Moon Tiara Action</li>
+                    <li>Moon Spiral Heart Attack</li>
+                    <li>Silver Crystal Healing</li>
+                    <li>Infinite Empathy & Hugs</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Trusted Allies</h3>
+                <ul>
+                    <li><strong>Luna:</strong> The talking mentor cat</li>
+                    <li><strong>The Inner Senshi:</strong> Mercury, Mars, Jupiter, Venus</li>
+                    <li><strong>Tuxedo Mask:</strong> Rose-throwing dramatic boyfriend</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Made with 💖 by a Moonie | © 2026 Usagi Fan Project</p>
+    </footer>
+
+</body>
+</html>
